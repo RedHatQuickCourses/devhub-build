@@ -12,7 +12,7 @@ You must also ensure that you have a `janus-idp.io/tekton` annotation in your ca
 
 * Install the `Red Hat OpenShift Pipelines` operator by following the official product documentation at https://access.redhat.com/documentation/en-us/red_hat_openshift_pipelines/1.14/html-single/installing_and_configuring/index#op-installing-pipelines-operator-in-web-console_installing-pipelines
 
-* (optional) Download the Tekton CLI (`tkn`) for your platform from https://mirror.openshift.com/pub/openshift-v4/clients/pipelines/latest. This will come in handy when troubleshooting and debugging pipeline runs.
+* (optional) Download the Tekton CLI (`tkn`) for your platform from https://mirror.openshift.com/pub/openshift-v4/clients/pipelines/latest/. This will come in handy when troubleshooting and debugging pipeline runs.
 
 * You must have enabled and configured the Kubernetes plugin for RHDH as per the instructions in the xref:topology.adoc[Kubernetes and Topology Plugin] section. The Kubernetes plugin must be made aware of the `pipelineruns` and `taskruns` custom resources in the `tekton.dev` group for the Tekton plugin to get data from pipeline runs. You must also ensure that the `ClusterRole` for the `default` service account has read-only access to these custom resources.
 
